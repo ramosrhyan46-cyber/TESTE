@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prioridade Expressa - Faber-Castell</title>
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+
+    <script>
+        window.googlePixelId = "6925e37efa3457c89e6b3cd0";
+        var a = document.createElement("script");
+        a.setAttribute("async", "");
+        a.setAttribute("defer", "");
+        a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel-google.js");
+        document.head.appendChild(a);
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17733969488"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'AW-17733969488');
+    </script>
+
+    <!-- Event snippet for Compra conversion page -->
+    <script>
+        gtag('event', 'conversion', {
+            'send_to': 'AW-17733969488/v58HCLGW68EbENDMm4hC',
+            'value': 0.0,
+            'currency': 'BRL',
+            'transaction_id': ''
+        });
+    </script>
+
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #ffffff;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .header-logo {
+            max-width: 180px;
+            margin-bottom: 20px;
+            background-color: rgb(255, 0, 0);
+            /* Added background for visibility */
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            padding: 30px 20px;
+            text-align: center;
+            border: 2px solid #D4AF37;
+            /* Gold border */
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Decorative ribbon */
+        .ribbon {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background: #D4AF37;
+            color: #fff;
+            padding: 5px 15px;
+            font-size: 12px;
+            font-weight: bold;
+            border-bottom-left-radius: 10px;
+        }
+
+        h1 {
+            color: #E61E25;
+            /* Faber-Castell Red */
+            font-size: 26px;
+            line-height: 1.2;
+            font-weight: 800;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .queue-counter {
+            font-size: 32px;
+            color: #d32e2e;
+            font-weight: 800;
+            background: #fff0f0;
+            padding: 10px;
+            border-radius: 8px;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px dashed #d32e2e;
+        }
+
+        .alert-box {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 15px;
+            margin-bottom: 25px;
+            text-align: left;
+            font-size: 14px;
+            color: #856404;
+        }
+
+        .delivery-date {
+            font-size: 28px;
+            color: #d32e2e;
+            font-weight: 800;
+            margin: 10px 0;
+            text-decoration: underline;
+        }
+
+        .copy-text {
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .offer-box {
+            background: linear-gradient(135deg, #E61E25 0%, #B3161B 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 20px rgba(157, 34, 53, 0.3);
+            position: relative;
+        }
+
+        .offer-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #D4AF37;
+            /* Gold */
+        }
+
+        .offer-price {
+            font-size: 42px;
+            font-weight: 800;
+            margin: 10px 0;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .scarcity-badge {
+            background: #D4AF37;
+            color: #000;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 12px;
+            display: inline-block;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .btn-cta {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            background: #28a745;
+            color: white;
+            font-size: 20px;
+            font-weight: 700;
+            padding: 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(40, 167, 69, 0.4);
+            transition: transform 0.2s, background 0.2s;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+            animation: pulse 2s infinite;
+        }
+
+        .btn-cta:hover {
+            background: #218838;
+            transform: scale(1.02);
+        }
+
+        .btn-cta i {
+            margin-right: 10px;
+            font-size: 24px;
+        }
+
+        .warning-footer {
+            margin-top: 25px;
+            color: #d32e2e;
+            font-size: 13px;
+            font-weight: 600;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+
+        .timer {
+            font-size: 14px;
+            color: #666;
+            margin-top: 10px;
+        }
+
+        .timer span {
+            color: #d32e2e;
+            font-weight: bold;
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(40, 167, 69, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(40, 167, 69, 0);
+            }
+        }
+
+        /* Mobile adjustments */
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 22px;
+            }
+
+            .queue-counter {
+                font-size: 28px;
+            }
+
+            .delivery-date {
+                font-size: 24px;
+            }
+
+            .offer-price {
+                font-size: 36px;
+            }
+
+            .btn-cta {
+                font-size: 18px;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <img src="../quiz/images/logo-fabercastell.png" alt="Faber-Castell" class="header-logo">
+
+    <div class="container">
+        <div class="ribbon">URGENTE</div>
+
+        <h1>Seu pedido está na fila – <span id="queue-count">1347</span> pessoas na sua frente neste momento</h1>
+
+        <div class="alert-box">
+            <strong>⚠️ ALERTA DE DEMANDA:</strong> Devido à altíssima demanda de Volta às Aulas, os Correios estão com
+            atraso
+            médio de 2 meses nas entregas padrão.
+        </div>
+
+        <p class="copy-text">
+            Sua previsão de entrega atual sem prioridade é:
+        </p>
+        <div class="delivery-date">Abril/Maio 2026</div>
+
+        <div class="offer-box">
+            <div class="scarcity-badge">Vagas limitadas a 20 pessoas</div>
+            <h2 class="offer-title">Prioridade Expressa Volta às Aulas</h2>
+            <p style="font-size: 14px; opacity: 0.9;">Receba garantido antes das aulas</p>
+
+            <div class="offer-price">R$ 19,90</div>
+
+            <p style="font-size: 12px; margin-top: 5px;">Taxa única de urgência logística</p>
+        </div>
+
+        <!-- Link to checkout/payment for the upsell -->
+        <a href="https://comprasprotegidas.com.br/ZybXAfQB" class="btn-cta">
+            <span>✅</span> Quero adiantar meu pedido.
+        </a>
+
+        <div class="timer">
+            Oferta expira em: <span id="countdown">10:00</span>
+        </div>
+
+        <div class="warning-footer">
+            ⚠️ Se você fechar esta página sem ativar a prioridade, seu pedido volta para o final da fila e só chega em
+            Abril/Maio.
+        </div>
+    </div>
+
+    <script>
+        // Queue Counter Animation
+        let count = 1347;
+        const queueElement = document.getElementById('queue-count');
+
+        setInterval(() => {
+            // Randomly increase by 1-3 people every few seconds
+            const increase = Math.floor(Math.random() * 3) + 1;
+            count += increase;
+            queueElement.textContent = count.toLocaleString('pt-BR');
+        }, 2500);
+
+        // Countdown Timer
+        let time = 600; // 10 minutes in seconds
+        const timerElement = document.getElementById('countdown');
+
+        setInterval(() => {
+            if (time > 0) {
+                time--;
+                const minutes = Math.floor(time / 60);
+                const seconds = time % 60;
+                timerElement.textContent = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            }
+        }, 1000);
+    </script>
+
+</body>
+
+</html>
